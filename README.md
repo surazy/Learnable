@@ -1,3 +1,12 @@
+# Learnable
+
+This repository adapts [StudyNotion, a MERN ed-tech project](https://github.com/Aniruddha-Gade/Study-Notion-EdTech__MERN-Stack). The inherited overview, diagrams, video, and demo below describe the upstream project, not a verified deployment of this fork.
+
+The local work includes changes to the [category endpoint and catalog data flow](https://github.com/surazy/Learnable/commit/394c1865876cd8b714ac3fdc490f2d8e02e2c79c). The frontend and backend each have their own `package.json`: run `npm install` and `npm run dev` separately from [frontend](frontend) and [backend](backend), after configuring a test backend environment.
+
+---
+
+## Upstream StudyNotion documentation
 
 <img src='https://github.com/Aniruddha-Gade/Study-Notion-EdTech__MERN-Stack/blob/main/frontend/src/assets/Logo/Logo-Full-Light.png' />
 
@@ -253,17 +262,3 @@ Utilized several React hooks for efficient state management and dynamic behavior
 
 # Footer
 <img width='100%' src='https://github.com/Aniruddha-Gade/Study-Notion-EdTech__MERN-Stack/blob/main/screenshots/footer.png' />
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
